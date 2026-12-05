@@ -1,0 +1,15 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.env
+.env.*
+.git
+__pycache__/
+*.pyc
+*.mp4
+*.webm
+assets/
+site/
+data/*
+!data/body-annotations.feather
+build/*
+!build/graph.npz
+!build/mb_gains.npz
